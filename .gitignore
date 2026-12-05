@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.ogv
+.DS_Store

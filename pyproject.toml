@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sprite-matte-toolkit"
+version = "0.1.0"
+description = "Lightweight Python + FFmpeg CLI toolkit for sprite matte cleanup, connected-component slicing, and game engine OGV conversion."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10.0",
+]
+
+[project.scripts]
+sprite-matte = "sprite_matte.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sprite_matte*"]
